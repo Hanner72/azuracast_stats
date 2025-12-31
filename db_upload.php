@@ -10,7 +10,7 @@ $listeners_current_fertig = $listeners_current['listeners']['current'];
 ?>
 
 
-<?php 
-$statement = $pdo->prepare("INSERT INTO listeners (current) VALUES ('$listeners_current_fertig')");
-$statement->execute(array('$listeners_current_fertig'));   
+<?php
+$statement = $pdo->prepare("INSERT INTO listeners (current) VALUES (?)");
+$statement->execute(array($listeners_current_fertig));
 ?>

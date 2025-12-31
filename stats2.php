@@ -1,5 +1,5 @@
 <?php
- $con = mysqli_connect('mysql80b.ssl-net.net','h13u228','Da05nnerj12','h13u228_stats');
+ include ("inc/config.inc.php");
 ?>
 <!DOCTYPE HTML>
 <html>
